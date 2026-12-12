@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Why a chip needs a network",
+    "file": "chapters/01-noc-fundamentals.md",
+    "part": "Architecture"
+  },
+  {
+    "title": "2. Connect transport to the system protocol",
+    "file": "chapters/02-system-interface.md",
+    "part": "Architecture"
+  },
+  {
+    "title": "3. Choosing an on-chip interconnect topology",
+    "file": "chapters/03-topology.md",
+    "part": "Paths"
+  },
+  {
+    "title": "4. Choosing routes and proving packets can advance",
+    "file": "chapters/04-routing.md",
+    "part": "Paths"
+  },
+  {
+    "title": "5. Moving traffic without overflowing the next router",
+    "file": "chapters/05-flow-control.md",
+    "part": "Implementation and evaluation"
+  },
+  {
+    "title": "6. Inside a router: buffers, matching, and timing",
+    "file": "chapters/06-router-microarchitecture.md",
+    "part": "Implementation and evaluation"
+  },
+  {
+    "title": "7. Power, resilience, and the distance from an ideal fabric",
+    "file": "chapters/07-power-and-open-problems.md",
+    "part": "Implementation and evaluation"
+  }
+]

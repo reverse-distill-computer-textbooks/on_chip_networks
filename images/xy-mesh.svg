@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
+<title id="title">X-then-Y route on a three-by-three mesh</title><desc id="desc">The selected four-hop path runs across the top row and down the right column. Other grid edges are unused.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3 0 6z" fill="#194b9b"/></marker></defs>
+<rect width="560" height="300" rx="15" fill="#f1f7fa"/><path d="M100 70H380M100 152H380M100 234H380M100 70V234M240 70V234M380 70V234" fill="none" stroke="#b3c6d4" stroke-width="4"/>
+<path d="M111 70H219M251 70H359M380 81V131M380 163V213" fill="none" stroke="#194b9b" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="100" cy="70" r="8" fill="#194b9b"/><circle cx="240" cy="70" r="8" fill="#64829b"/><circle cx="380" cy="70" r="8" fill="#64829b"/><circle cx="100" cy="152" r="8" fill="#64829b"/><circle cx="240" cy="152" r="8" fill="#64829b"/><circle cx="380" cy="152" r="8" fill="#64829b"/><circle cx="100" cy="234" r="8" fill="#64829b"/><circle cx="240" cy="234" r="8" fill="#64829b"/><circle cx="380" cy="234" r="8" fill="#194b9b"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#1f3a55">
+<text x="82" y="45">Source (0,0)</text><text x="391" y="260">Destination (2,2)</text><text x="195" y="102">X first</text><text x="396" y="172">then Y</text>
+</g></svg>
